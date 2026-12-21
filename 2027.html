@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>友夢生醫股份有限公司 | Tomoyume Bio-Medical — 2027 Edison Awards Nominee</title>
+  <!-- Google Fonts: Inter & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#050C1A',
+              900: '#0A192F',
+              800: '#112240',
+              700: '#1D3557',
+            },
+            champagne: {
+              100: '#FAF6EE',
+              200: '#F1E6CE',
+              300: '#E5CFA3',
+              400: '#D4B475',
+              500: '#C5A059',
+              600: '#A6833E',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'Inter', 'sans-serif'],
+            display: ['Inter', '"Noto Sans TC"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Subtle glassmorphism and ambient lighting helpers */
+    .glass-dark {
+      background: rgba(17, 34, 64, 0.55);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(212, 180, 117, 0.25);
+    }
+    .glass-light {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(10, 25, 47, 0.06);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F1E6CE 0%, #D4B475 50%, #C5A059 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-glow {
+      background: radial-gradient(circle at 75% 35%, rgba(197, 160, 89, 0.18) 0%, rgba(10, 25, 47, 0) 55%),
+                  radial-gradient(circle at 20% 80%, rgba(29, 53, 87, 0.45) 0%, rgba(10, 25, 47, 0) 60%);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-navy-900 font-sans antialiased selection:bg-champagne-400/30 selection:text-navy-900">
+
+  <!-- Header / Navigation Bar -->
+  <header class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-navy-950/85 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-champagne-300 to-champagne-600 flex items-center justify-center shadow-lg shadow-champagne-500/20">
+            <svg class="w-5 h-5 text-navy-950" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-white font-semibold tracking-wide text-base sm:text-lg leading-tight group-hover:text-champagne-300 transition-colors">
+              友夢生醫 <span class="text-champagne-400/70 font-light mx-1">|</span> Tomoyume Bio-Medical
+            </span>
+            <span class="text-[11px] tracking-[0.2em] uppercase text-slate-400 hidden sm:block">Innovation in Exosome Science</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-200">
+          <a href="#about" class="hover:text-champagne-300 transition-colors">關於我們</a>
+          <a href="#recognition" class="hover:text-champagne-300 transition-colors">榮耀肯定</a>
+          <a href="#capabilities" class="hover:text-champagne-300 transition-colors">核心技術</a>
+          <a href="#products" class="hover:text-champagne-300 transition-colors">應用產品</a>
+          <a href="#contact" class="px-4 py-2 rounded-full border border-champagne-400/50 text-champagne-200 hover:bg-champagne-400 hover:text-navy-950 transition-all">聯絡我們</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="開啟選單" class="md:hidden p-2 rounded-lg text-slate-200 hover:bg-white/10 transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path id="menu-icon-path" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy-900/95 border-b border-white/10 px-4 pt-2 pb-5 space-y-2">
+      <a href="#about" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-champagne-300 transition-colors">關於我們</a>
+      <a href="#recognition" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-champagne-300 transition-colors">榮耀肯定</a>
+      <a href="#capabilities" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-champagne-300 transition-colors">核心技術</a>
+      <a href="#products" class="block px-3 py-2.5 rounded-lg text-slate-200 hover:bg-white/10 hover:text-champagne-300 transition-colors">應用產品</a>
+      <a href="#contact" class="block px-3 py-2.5 rounded-lg text-champagne-300 font-medium hover:bg-white/10 transition-colors">聯絡我們</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-navy-950 text-white overflow-hidden">
+      <!-- Ambient Background Glow & Grid -->
+      <div class="absolute inset-0 hero-glow pointer-events-none"></div>
+      <div class="absolute inset-0 opacity-[0.04] pointer-events-none" style="background-image: radial-gradient(#D4B475 1px, transparent 1px); background-size: 28px 28px;"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Hero Copy -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-champagne-500/15 border border-champagne-400/35 text-champagne-200 text-xs sm:text-sm font-medium tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-champagne-400 animate-pulse"></span>
+              <span>INTERNATIONAL INNOVATION MILESTONE</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
+              榮獲 2027 愛迪生獎提名<br>
+              <span class="gold-gradient-text font-display text-2xl sm:text-3xl lg:text-4xl font-semibold block mt-2">
+                2027 Edison Awards Nominee
+              </span>
+            </h1>
+
+            <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              友夢生醫股份有限公司專注於創新外泌體研發與前瞻生醫科學應用，以嚴謹的科學實證與國際級品質標準，推動再生與精準健康領域的永續突破，榮幸獲頒 2027 愛迪生獎提名肯定。
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+              <a href="#recognition" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gradient-to-r from-champagne-400 to-champagne-600 text-navy-950 font-semibold shadow-lg shadow-champagne-500/25 hover:from-champagne-300 hover:to-champagne-500 transition-all text-center">
+                探索榮耀肯定
+              </a>
+              <a href="#capabilities" class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-white/25 text-white font-medium hover:bg-white/10 transition-all text-center">
+                了解核心技術
+              </a>
+            </div>
+          </div>
+
+          <!-- Dedicated Spotlight Card for Official Edison Awards Badge -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="glass-dark rounded-3xl p-8 sm:p-10 w-full max-w-sm text-center shadow-2xl shadow-black/40 relative overflow-hidden">
+              <div class="absolute -top-12 -right-12 w-32 h-32 rounded-full bg-champagne-400/15 blur-2xl pointer-events-none"></div>
+              <p class="text-xs uppercase tracking-[0.25em] text-champagne-300 font-semibold mb-6">
+                Official Nominee Seal
+              </p>
+              
+              <!-- Exact Required HTML Snippet (Unmodified) -->
+              <div class="flex justify-center items-center py-2">
+                <a href="https://edisonawards.com/?utm_source=nominee_seal&utm_medium=badge&utm_campaign=2027_nominees" target="_blank" rel="noopener"><img src="https://8077356.fs1.hubspotusercontent-na1.net/hubfs/8077356/2027%20Awards%20Season/NomineeSeal27.png" alt="2027 Edison Awards Nominee" width="160"></a>
+              </div>
+
+              <div class="mt-6 pt-5 border-t border-white/10">
+                <p class="text-white font-medium text-sm">友夢生醫股份有限公司</p>
+                <p class="text-slate-400 text-xs mt-1">Tomoyume Bio-Medical</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 lg:py-24 bg-white border-b border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center space-y-4">
+          <span class="text-xs uppercase tracking-[0.25em] text-champagne-600 font-semibold">About Us</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-navy-900">關於友夢生醫</h2>
+          <div class="w-12 h-0.5 bg-champagne-400 mx-auto rounded-full"></div>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed pt-2">
+            友夢生醫股份有限公司（Tomoyume Bio-Medical）深耕生醫研發領域，致力於將尖端外泌體技術轉化為兼具安全性、穩定性與高價值的健康與保養應用方案。我們以嚴謹的科學態度、透明的品質管理及跨國視野，攜手產業夥伴共同開創生醫新紀元。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recognition / About the Award Section -->
+    <section id="recognition" class="py-20 lg:py-28 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="glass-light rounded-3xl p-8 sm:p-12 lg:p-16 shadow-xl shadow-navy-900/5 border border-champagne-200/60">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            
+            <!-- Badge Column -->
+            <div class="lg:col-span-4 flex flex-col items-center text-center lg:border-r lg:border-slate-200/80 lg:pr-10">
+              <div class="p-6 rounded-2xl bg-navy-950/5 border border-champagne-300/40 inline-flex items-center justify-center">
+                <!-- Exact Required HTML Snippet (Unmodified) -->
+                <a href="https://edisonawards.com/?utm_source=nominee_seal&utm_medium=badge&utm_campaign=2027_nominees" target="_blank" rel="noopener"><img src="https://8077356.fs1.hubspotusercontent-na1.net/hubfs/8077356/2027%20Awards%20Season/NomineeSeal27.png" alt="2027 Edison Awards Nominee" width="160"></a>
+              </div>
+              <p class="text-xs tracking-widest uppercase text-champagne-600 font-semibold mt-4">Edison Awards™ 2027</p>
+              <p class="text-xs text-slate-500 mt-1">全球創新與研發卓越指標</p>
+            </div>
+
+            <!-- Award Explanation Column -->
+            <div class="lg:col-span-8 space-y-5">
+              <span class="text-xs uppercase tracking-[0.25em] text-champagne-600 font-semibold">Global Recognition</span>
+              <h2 class="text-2xl sm:text-3xl font-bold text-navy-900">
+                榮耀肯定：愛迪生獎（Edison Awards）
+              </h2>
+              <p class="text-slate-600 leading-relaxed text-base">
+                愛迪生獎（Edison Awards）為紀念發明家湯瑪斯・愛迪生而設立，長年被視為全球最具公信力的創新獎項之一，旨在表彰在產品開發、技術突破與以人為本的設計上展現卓越貢獻的領先團隊。
+              </p>
+              <p class="text-slate-600 leading-relaxed text-base">
+                本次獲得 2027 愛迪生獎提名，代表友夢生醫在外泌體技術應用與生醫研發上的創新成果獲得國際評審關注。未來我們將持續投入科學驗證與品質精進，為全球合作夥伴與消費者帶來更值得信賴的生醫解決方案。
+              </p>
+              <div class="pt-2">
+                <a href="https://edisonawards.com/?utm_source=nominee_seal&utm_medium=badge&utm_campaign=2027_nominees" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-navy-900 hover:text-champagne-600 transition-colors">
+                  前往愛迪生獎官方網站了解詳情
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities Section -->
+    <section id="capabilities" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+          <span class="text-xs uppercase tracking-[0.25em] text-champagne-600 font-semibold">Core Capabilities</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-navy-900">核心技術與專業服務</h2>
+          <div class="w-12 h-0.5 bg-champagne-400 mx-auto rounded-full"></div>
+          <p class="text-slate-600 pt-2">
+            結合前瞻研發能量、嚴格品管流程與彈性客製化方案，打造值得信賴的生醫研發合作平台。
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <div class="group rounded-3xl p-8 bg-slate-50 border border-slate-100 hover:border-champagne-300 hover:bg-white hover:shadow-xl hover:shadow-navy-900/5 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-navy-900 text-champagne-300 flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <p class="text-xs uppercase tracking-widest text-champagne-600 font-semibold mb-2">Exosome Isolation</p>
+            <h3 class="text-xl font-bold text-navy-900 mb-3">外泌體分離與純化</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              專注於高效能外泌體的分離純化與品質控管，透過系統性實驗分析與標準化製程，確保原料純度與穩定性。
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="group rounded-3xl p-8 bg-slate-50 border border-slate-100 hover:border-champagne-300 hover:bg-white hover:shadow-xl hover:shadow-navy-900/5 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-navy-900 text-champagne-300 flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <p class="text-xs uppercase tracking-widest text-champagne-600 font-semibold mb-2">Bio-Encapsulation</p>
+            <h3 class="text-xl font-bold text-navy-900 mb-3">生物封裝傳遞技術</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              結合前瞻生物封裝與活性穩定化技術，有效維持成分活性並提升配方相容性，協助打造高效且溫和的應用體驗。
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="group rounded-3xl p-8 bg-slate-50 border border-slate-100 hover:border-champagne-300 hover:bg-white hover:shadow-xl hover:shadow-navy-900/5 transition-all duration-300">
+            <div class="w-14 h-14 rounded-2xl bg-navy-900 text-champagne-300 flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+              </svg>
+            </div>
+            <p class="text-xs uppercase tracking-widest text-champagne-600 font-semibold mb-2">Biomedical Applications</p>
+            <h3 class="text-xl font-bold text-navy-900 mb-3">跨領域生醫應用</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">
+              整合研發能量與彈性 B2B 合作模式，提供跨領域配方開發、安全性評估與客製化產品方案，攜手品牌夥伴共創價值。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Application Product Section -->
+    <section id="products" class="py-20 lg:py-28 bg-slate-50 border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+          <span class="text-xs uppercase tracking-[0.25em] text-champagne-600 font-semibold">Featured Application</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-navy-900">應用產品</h2>
+          <div class="w-12 h-0.5 bg-champagne-400 mx-auto rounded-full"></div>
+          <p class="text-slate-600 pt-2">
+            將友夢生醫的核心研發成果轉化為日常保養精品，展現科學與美學的細膩融合。
+          </p>
+        </div>
+
+        <div class="glass-light rounded-3xl overflow-hidden shadow-xl shadow-navy-900/5 border border-champagne-200/70">
+          <div class="grid lg:grid-cols-12 items-stretch">
+            
+            <!-- Left Visual Showcase -->
+            <div class="lg:col-span-5 bg-navy-950 text-white p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute inset-0 hero-glow pointer-events-none"></div>
+              <div class="absolute -bottom-16 -left-16 w-48 h-48 rounded-full bg-champagne-400/15 blur-3xl pointer-events-none"></div>
+              
+              <div class="relative flex items-center justify-between mb-5">
+                <span class="px-3.5 py-1 rounded-full bg-champagne-500/20 border border-champagne-400/40 text-champagne-200 text-xs font-medium tracking-wider uppercase">
+                  Application Product
+                </span>
+                <span class="text-xs text-slate-300 tracking-wide">規格：單一規格</span>
+              </div>
+
+              <!-- Product Image Showcase -->
+              <div class="relative my-auto rounded-2xl overflow-hidden border border-champagne-300/35 shadow-2xl shadow-black/40 bg-white aspect-[4/3] sm:aspect-[5/4] lg:aspect-[4/3] group">
+                <img
+                  src="JS官網縮圖用.jpg"
+                  alt="J·STARMI 友夢生醫 NEW高級煥顏精華組"
+                  class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x600/0A192F/D4B475?text=J%C2%B7STARMI+Tomoyume';"
+                >
+              </div>
+
+              <div class="relative mt-6 pt-5 border-t border-white/10 text-center">
+                <p class="text-xs uppercase tracking-[0.22em] text-champagne-300 font-semibold">J·STARMI &bull; Tomoyume Collection</p>
+                <p class="text-xs text-slate-300 tracking-wide mt-1">
+                  Milk Exosomes &bull; Bioactive Factors &amp; Ultra-Hydrating Serum
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Product Details -->
+            <div class="lg:col-span-7 p-8 sm:p-12 lg:p-14 flex flex-col justify-center space-y-6 bg-white">
+              <div class="space-y-2">
+                <div class="flex flex-wrap items-center gap-3">
+                  <span class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne-600">代表性保養應用</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-navy-800 text-xs font-medium">單一規格</span>
+                </div>
+                <h3 class="text-2xl sm:text-3xl font-bold text-navy-900">NEW高級煥顏精華組</h3>
+                <p class="text-champagne-600 font-medium text-sm sm:text-base">
+                  牛奶外泌體 &bull; 活泌複合因子 &amp; 超保濕精華液
+                </p>
+                <p class="text-slate-400 text-xs sm:text-sm font-display">
+                  Milk Exosomes &bull; Bioactive Factors &amp; Ultra-Hydrating Serum
+                </p>
+              </div>
+
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                結合友夢生醫對外泌體應用的研發經驗與溫和親膚配方，以細緻質地為肌膚帶來深層補水與滋潤呵護，協助維持肌膚水潤光澤與柔嫩觸感，打造質感日常保養儀式。
+              </p>
+
+              <!-- Product Highlights Grid -->
+              <div class="grid sm:grid-cols-3 gap-4 pt-2">
+                <div class="rounded-2xl bg-slate-50 border border-slate-100 p-4">
+                  <p class="text-navy-900 font-semibold text-sm mb-1">牛奶外泌體活性應用</p>
+                  <p class="text-slate-500 text-xs leading-relaxed">嚴選溫和原料配方，展現細緻滋養與舒適親膚感受。</p>
+                </div>
+                <div class="rounded-2xl bg-slate-50 border border-slate-100 p-4">
+                  <p class="text-navy-900 font-semibold text-sm mb-1">活泌複合因子</p>
+                  <p class="text-slate-500 text-xs leading-relaxed">協同多重保養精華成分，協助維持肌膚健康光采。</p>
+                </div>
+                <div class="rounded-2xl bg-slate-50 border border-slate-100 p-4">
+                  <p class="text-navy-900 font-semibold text-sm mb-1">深層超保濕修護</p>
+                  <p class="text-slate-500 text-xs leading-relaxed">清爽好吸收的水潤質地，長效鎖住水分並舒緩乾燥。</p>
+                </div>
+              </div>
+
+              <!-- CTA Button -->
+              <div class="pt-4">
+                <a href="https://www.tomoyume.com/product_d.php?lang=tw&tb=1&id=18" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-3.5 rounded-full bg-navy-900 text-champagne-200 font-semibold shadow-lg shadow-navy-900/15 hover:bg-champagne-500 hover:text-navy-950 transition-all">
+                  查看產品詳情
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA Banner -->
+    <section id="contact" class="py-16 lg:py-20 bg-navy-900 text-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+        <span class="text-xs uppercase tracking-[0.25em] text-champagne-300 font-semibold">Partner With Us</span>
+        <h2 class="text-2xl sm:text-3xl font-bold">攜手開創生醫創新未來</h2>
+        <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base">
+          歡迎品牌夥伴、研發機構與通路客戶與我們聯繫，探索外泌體應用與客製化開發的更多可能。
+        </p>
+        <div class="pt-2">
+          <a href="https://www.tomoyume.com/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-gradient-to-r from-champagne-400 to-champagne-600 text-navy-950 font-semibold shadow-lg shadow-champagne-500/20 hover:from-champagne-300 hover:to-champagne-500 transition-all">
+            前往友夢生醫官方網站
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-400 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <p>&copy; 2027 友夢生醫股份有限公司 Tomoyume Bio-Medical. All rights reserved.</p>
+      <a href="https://www.tomoyume.com/" target="_blank" rel="noopener" class="text-champagne-300 hover:text-champagne-200 transition-colors">
+        https://www.tomoyume.com/
+      </a>
+    </div>
+  </footer>
+
+  <!-- Interactive Mobile Menu Script -->
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-btn');
+      const menu = document.getElementById('mobile-menu');
+      const iconPath = document.getElementById('menu-icon-path');
+
+      if (!btn || !menu || !iconPath) return;
+
+      btn.addEventListener('click', () => {
+        const isHidden = menu.classList.contains('hidden');
+        menu.classList.toggle('hidden');
+        iconPath.setAttribute(
+          'd',
+          isHidden ? 'M6 18L18 6M6 6l12 12' : 'M4 6h16M4 12h16M4 18h16'
+        );
+      });
+
+      // Close mobile menu when clicking a navigation link
+      menu.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          menu.classList.add('hidden');
+          iconPath.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
